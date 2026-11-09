@@ -1,0 +1,7 @@
+hl.env("AQ_DRM_DEVICES", "/dev/dri/igpu")
+hl.env("XCURSOR_SIZE", "24")
+hl.env("HYPRCURSOR_SIZE", "24")
+hl.env("QT_QPA_PLATFORMTHEME","hyprqt6engine")
+hl.exec_cmd('gsettings set org.gnome.desktop.interface color-scheme "prefer-dark"')
+hl.exec_cmd('gsettings set org.gnome.desktop.interface gtk-theme "adw-gtk3"')
+hl.exec_cmd('gsettings set org.gnome.desktop.wm.preferences button-layout ":"')

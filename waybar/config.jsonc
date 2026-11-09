@@ -1,0 +1,91 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 20,
+    "spacing": 0,
+    "modules-left": [
+        "hyprland/workspaces",
+        "hyprland/window"
+    ],
+    "modules-center": [
+        "clock"
+    ],
+    "modules-right": [
+        "pulseaudio/slider",
+        "tray",
+        "bluetooth",
+        "network",
+        "custom/battery"
+    ],
+    // Workspaces
+    "hyprland/workspaces": {
+        "format": "{name}",
+        "format-active": "{name}",
+        "format-occupied": "{name}",
+        "format-empty": "{name}",
+        "sort-by": "number",
+        "on-click": "activate",
+        "all-outputs": true
+    },
+    // Active window
+    "hyprland/window": {
+        "format": "{initialTitle}",
+        "max-length": 50,
+        // "separate-outputs": true,
+        "rewrite": {
+            "": "Desktop"
+        }
+    },
+    // Center clock
+    "clock": {
+        "format": "{:%d-%m-%y %R %A}",
+        "interval": 1,
+        "tooltip": false
+    },
+    "tray": {},
+    "pulseaudio/slider": {
+        "min": 0,
+        "max": 200,
+        "orientation": "horizontal",
+        "on-click-right": "pavucontrol --tab 3",
+        "zero-on-mute": false,
+        "unmute-on-volume-change": false
+    },
+    "bluetooth": {
+        "format-on": "",
+        "format-off": "",
+        "format-connected": " {device_alias}",
+        "format-connected-battery": " {device_alias} {device_battery_percentage}%",
+        "format-device-preference": [
+            "device1",
+            "device2"
+        ], // preference list deciding the displayed device
+        "tooltip-format": "{controller_alias}\t{controller_address}\n\n{num_connections} connected",
+        "tooltip-format-connected": "{controller_alias}\t{controller_address}\n\n{num_connections} connected\n\n{device_enumerate}",
+        "tooltip-format-enumerate-connected": "{device_alias}\t{device_address}",
+        "tooltip-format-enumerate-connected-battery": "{device_alias}\t{device_address}\t{device_battery_percentage}%",
+        "on-click": "kitty -e bluetui"
+    },
+    "network": {
+        // "interface": "wlp192s0",
+        "format": "{ifname}",
+        "interval": 5,
+        "format-wifi": "\t↑{bandwidthUpBytesCompact:<iB} ↓{bandwidthDownBytesCompact:<iB}",
+        "format-ethernet": "󰌗\t↑{bandwidthUpBytesCompact:<iB} ↓{bandwidthDownBytesCompact:<iB}",
+        "format-disconnected": "",
+        "tooltip-format": "{ifname}",
+        "tooltip-format-wifi": "{essid} ({signalStrength}%) \n↑{txBitrate} ↓{rxBitrate}\n{ipaddr}",
+        "tooltip-format-ethernet": "{ifname} 󰌗\n{linkSpeed}\n{ipaddr}",
+        "tooltip-format-disconnected": "Disconnected",
+        "max-length": 20,
+        "expand": true,
+        "on-click": "kitty -e nmtui"
+    },
+    // Battery
+    "custom/battery": {
+        "exec": "~/.config/waybar/custom/battery.sh",
+        "return-type": "json",
+        "interval": 0,
+        "tooltip": true
+    }
+}
