@@ -11,6 +11,8 @@
         "clock"
     ],
     "modules-right": [
+        "cpu_graph",
+        "cpu",
         "pulseaudio/slider",
         "tray",
         "bluetooth",
@@ -41,6 +43,15 @@
         "format": "{:%d-%m-%y %R %A}",
         "interval": 1,
         "tooltip": false
+    },
+    "cpu_graph": {
+        "graph_type": "bar",
+        "interval": 2,
+        "width": 20
+    },
+    "cpu": {
+        "interval": 1,
+        "format": "{usage:>2}% "
     },
     "tray": {},
     "pulseaudio/slider": {
