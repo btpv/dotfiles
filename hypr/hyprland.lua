@@ -1,5 +1,6 @@
 require("hardware")
 require("env")
+require("style")
 
 terminal = "kitty"
 fileManager = "dolphin"
