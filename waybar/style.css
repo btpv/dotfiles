@@ -75,6 +75,9 @@ button:hover {
 #pulseaudio-slider slider {
     background-color: transparent;
     box-shadow: none;
+    opacity: 0;
+    background-image: none;
+    border: none;
     
 }
 
