@@ -3,6 +3,8 @@ hl.env("XCURSOR_SIZE", "24")
 hl.env("HYPRCURSOR_THEME", "Adwaita")
 hl.env("HYPRCURSOR_SIZE", "24")
 hl.env("QT_QPA_PLATFORMTHEME", "hyprqt6engine")
+hl.env("GTK_THEME", "Adwaita:dark")
+-- hl.env("SAL_USE_VCLPLUGIN", "kf6")
 
 hl.on("hyprland.start", function()
     -- Apply GTK3, GTK4 & libadwaita theme, icons, cursor, and font
