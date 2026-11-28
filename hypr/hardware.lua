@@ -37,7 +37,7 @@ hl.monitor({
 hl.monitor({
     output = "eDP-2",
     mode = "2560x1600@165.00Hz",
-    position = "auto",
+    position = "0x0",
     scale = "1.25",
     vrr = 1
 })
