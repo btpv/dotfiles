@@ -33,8 +33,8 @@ hl.on("hyprland.start", require("startup"))
 -- Refer to https://wiki.hypr.land/Configuring/Basics/Variables/
 hl.config({
     general = {
-        gaps_in = 5,
-        gaps_out = 5,
+        gaps_in = 2,
+        gaps_out = 3,
 
         border_size = 1,
 
